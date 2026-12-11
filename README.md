@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🚀 GoSafe App
 
 GoSafe is a **safety-focused Flutter application** designed to enhance public security by integrating **real-time crime reports, and region-specific crime data, CCTV surveillance**. The app is intended for both users and police personnel to ensure safer navigation and reporting.
@@ -20,3 +21,7 @@ GoSafe is a **safety-focused Flutter application** designed to enhance public se
 - **Firebase** (for backend and real-time data storage)  
 - **OSRM & OSM APIs** (for route navigation and mapping)  
   
+=======
+# Go-Safe
+safe route finding application used to find the safest route between two points on the basis of the geographical crime report data
+>>>>>>> f6a62f25caf5e21e56788cfc2e489d4c7ea6ede9
